@@ -1,0 +1,52 @@
+body{
+    font-family: Tahoma,Verdana,sans-serif;
+    background-color: #f4f4f9;
+    color: #333333;
+    line-height: 1.6;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 0;
+
+}
+
+h1{
+    color: brown;
+}
+
+#mis_redes{
+    background-color: #ffffff;
+    border: 1px solid #333333;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.destacado{
+    background-color: #85b2e3;
+    padding: 15px;
+    border-left: 4px solid #0056b3;
+    font-weight: bold;
+}
+
+.tabla-bonita{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+
+}
+
+.tabla-bonita th{
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+    background-color: #0056b3;
+    color: white;
+
+}
+
+.tabla-bonita td{
+    border: 2px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
