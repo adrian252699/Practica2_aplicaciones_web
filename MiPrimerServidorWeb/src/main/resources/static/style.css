@@ -1,0 +1,115 @@
+:root{
+    --color-principal: #2c3e50;
+    --color-secundario: #3498db;
+    --color-fondo: #f4f6f8;
+    --color-texto: #333333;
+    --color-blanco: #ffffff;
+    --color-gris: #cccccc;
+}
+
+body{
+    display: grid;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 0;
+    margin-top: 0;
+    font-family: Tahoma,Verdana,sans-serif;
+}
+
+header{
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 20px;
+}
+
+#mis_redes{
+    background-color: #ffffff;
+    border: 1px solid #333333;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.foto-perfil{
+    float: left;
+    width: 180px;
+    height: 180px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.destacado{
+    background-color: var(--color-gris);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    overflow: auto;
+    transition: all 0.3s ease;
+    text-align: justify;
+}
+
+.destacado:hover,
+.tabla-bonita:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo-itson{
+    width: 120px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+
+.tabla-bonita{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+
+}
+
+.tabla-bonita th{
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+    background-color: #0056b3;
+    color: white;
+
+}
+
+.tabla-bonita td{
+    border: 2px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.menu{
+    background-color: var(--color-principal);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    color: var(--color-secundario);
+}
