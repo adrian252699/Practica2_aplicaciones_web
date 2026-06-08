@@ -2,25 +2,77 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Html sencillo</title>
+    <title>Hobbies</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="itson_logo.png">
+    <style>
+        .contenedor{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: center;
+            gap: 40px;
+            width: 600px;
+            height: 350px;
+            background-color: #f0f0f0;
+            border: 4px solid black;
+            margin: auto;
+        }
+        .hobbie{
+            width: 80px;
+            height: 80px;
+            background-color: #4a90e2;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            border-radius: 8px;
+            flex: 0 0 70px;
+        }
+
+    </style>
 </head>
 <body>
-    <header>
-        <img src="itson_logo.png" alt="logo">
-        <h1>Mis Hobbies</h1>
-    </header>
+<header>
+    <img class="logo-itson" src="itson_logo.png" alt="logo">
+    <h1>Mi portafolio</h1>
+
+    <h2>Hobbies</h2>
+    <section class="menu-nav" id="nav">
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="hobbies.html">Mis Hobbies</a>
+            <a href="areas_conocimiento.html"> Mis Conocimientos<a/>
+                <a href="#mis_redes"> Mis redes<a/>
+        </nav>
+    </section>
+</header>
 
     <main>
 
-        <ul>
-            <li>Jugar Videojuegos</li>
-            <li>Practicar Deportes</li>
-            <li>Investigar</li>
-        </ul>
-        <nav>
-            <a href="index.html">Volver</a>
-        </nav>
-    </main>
+        <div class="contenedor">
+            <div class="hobbie">Hobbie1</div>
+            <div class="hobbie">Hobbie2</div>
+            <div class="hobbie">Hobbie3</div>
+            <div class="hobbie">Hobbie4</div>
+            <div class="hobbie">Hobbie5</div>
+            <div class="hobbie">Hobbie6</div>
+            <div class="hobbie">Hobbie7</div>
+            <div class="hobbie">Hobbie8</div>
+        </div>
 
+    </main>
+    <footer>
+        <section id="mis_redes">
+            <h2>Contacto</h2>
+            <nav>
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">Linkedin</a>
+                <a href="https://www.github.com" target="_blank">GitHub</a>
+            </nav>
+        </section>
+    </footer>
 </body>
 </html>
